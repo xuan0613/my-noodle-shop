@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>葉家素食麵線糊 - 台南古早味</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- 導航欄 -->
+    <nav>
+        <ul>
+            <li><a href="#home">首頁</a></li>
+            <li><a href="#about">關於我們</a></li>
+            <li><a href="#menu">菜單</a></li>
+            <li><a href="#contact">聯絡資訊</a></li>
+            <li><a href="#order">線上預訂</a></li>
+        </ul>
+    </nav>
+
+    <!-- 首頁 -->
+    <section id="home" class="hero">
+        <h1>🍜 葉家素食麵線糊 🍜</h1>
+        <p>傳承三代的台南古早味 | 純素美味 | 在地小吃</p>
+        <img src="car.img" alt="麵線糊">
+        <p style="margin-top: 1rem; font-size: 1.2rem;">
+            每日新鮮熬煮 | 堅持傳統手工
+        </p>
+    </section>
+
+    <!-- 關於我們 -->
+    <section id="about" class="about">
+        <h2>關於我們</h2>
+        <p>
+            阿宏素食麵線糊創立於1985年，是台南在地的老字號素食小吃店。
+            我們堅持使用純天然食材，以傳統古法熬煮湯頭，
+            搭配手工麵線，創造出令人難忘的美味。
+        </p>
+        <br>
+        <p>
+            <strong>🌱 全素食材：</strong>嚴選新鮮蔬菜與天然調味<br>
+            <strong>👨‍🍳 手工製作：</strong>每日現做，保證新鮮<br>
+            <strong>❤️ 用心經營：</strong>38年來始終如一的好味道
+        </p>
+    </section>
+
+    <!-- 菜單 -->
+    <section id="menu" class="menu">
+        <h2>招牌菜單</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="noodles.img" alt="招牌麵線糊">
+                <h3>招牌素食麵線糊</h3>
+                <p>濃郁湯頭配上Q彈麵線</p>
+                <p class="price">小NT$ 55 大NT$ 65 特大NT$ 75</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="cake.img" alt="清湯麵線">
+                <h3>香煎蘿蔔糕</h3>
+                <p>外酥內嫩好滋味</p>
+                <p class="price">NT$ 50</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡資訊 -->
+    <section id="contact" class="contact">
+        <h2>聯絡資訊</h2>
+        <p>📍 地址：台南市中西區</p>
+        <p>📞 電話：06-234567</p>
+        <p>⏰ 營業時間：週一至週五 12:00 - 20:00</p>
+        <p>💡 每週六、日公休</p>
+    </section>
+
+    <!-- 預訂表單 -->
+    <section id="order" class="order-form">
+        <h2>🍜 即時預訂</h2>
+        <form id="orderForm">
+            <div class="form-group">
+                <label for="pickupTime">自取時間：</label>
+                <select id="pickupTime" name="pickupTime" required>
+                    <option value="">請選擇自取時間</option>
+                    <option value="12:00">12:00</option>
+                    <option value="12:30">12:30</option>
+                    <option value="13:00">13:00</option>
+                    <option value="13:30">13:30</option>
+                    <option value="14:00">14:00</option>
+                    <option value="14:30">14:30</option>
+                    <option value="15:00">15:00</option>
+                    <option value="15:30">15:30</option>
+                    <option value="16:00">16:00</option>
+                    <option value="16:30">16:30</option>
+                    <option value="17:00">17:00</option>
+                    <option value="17:30">17:30</option>
+                    <option value="18:00">18:00</option>
+                    <option value="18:30">18:30</option>
+                    <option value="19:00">19:00</option>
+                    <option value="19:30">19:30</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>麵線糊尺寸：</label>
+                <div class="size-options">
+                    <label class="size-item">
+                        <input type="radio" name="size" value="small" data-price="55" required>
+                        <span>小碗 NT$ 55</span>
+                    </label>
+                    <label class="size-item">
+                        <input type="radio" name="size" value="large" data-price="65">
+                        <span>大碗 NT$ 65</span>
+                    </label>
+                    <label class="size-item">
+                        <input type="radio" name="size" value="extra" data-price="75">
+                        <span>特大碗 NT$ 75</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>固定配料（請勾選需要的）：</label>
+                <div class="toppings-fixed">
+                    <label class="topping-item">
+                        <input type="checkbox" name="fixedTopping" value="香菜" checked>
+                        <span>香菜</span>
+                    </label>
+                    <label class="topping-item">
+                        <input type="checkbox" name="fixedTopping" value="素食排骨酥" checked>
+                        <span>素食排骨酥</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>免費加料：</label>
+                <div class="toppings-free">
+                    <label class="topping-item">
+                        <input type="checkbox" name="freeTopping" value="辣菜埔">
+                        <span>辣菜埔</span>
+                    </label>
+                    <label class="topping-item">
+                        <input type="checkbox" name="freeTopping" value="烏醋">
+                        <span>烏醋</span>
+                    </label>
+                    <label class="topping-item">
+                        <input type="checkbox" name="freeTopping" value="胡椒">
+                        <span>胡椒</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>加價配料：</label>
+                <div class="toppings-paid">
+                    <label class="topping-item">
+                        <input type="checkbox" name="paidTopping" value="菠菜" data-price="10">
+                        <span>菠菜 (+NT$ 10)</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>加點小菜：</label>
+                <div class="toppings-paid">
+                    <label class="topping-item">
+                        <input type="checkbox" name="paidTopping" value="蘿蔔糕" data-price="50">
+                        <span>蘿蔔糕 NT$ 50</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>飲料：</label>
+                <div class="drinks">
+                    <label class="drink-item">
+                        <input type="checkbox" name="drink" value="紅茶" data-price="20">
+                        <span>紅茶 NT$ 20</span>
+                    </label>
+                    <label class="drink-item">
+                        <input type="checkbox" name="drink" value="冬瓜茶" data-price="20">
+                        <span>冬瓜茶 NT$ 20</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="customerName">姓名：</label>
+                <input type="text" id="customerName" name="customerName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customerPhone">電話：</label>
+                <input type="tel" id="customerPhone" name="customerPhone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="notes">備註：</label>
+                <textarea id="notes" name="notes" rows="3"></textarea>
+            </div>
+
+            <div class="total-price">
+                總金額：<span id="totalAmount">NT$ 0</span>
+            </div>
+
+            <button type="submit" class="submit-btn">送出訂單</button>
+        </form>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer>
+        <p>&copy; 2024 葉家素食麵線糊 - 傳統好味道</p>
+    </footer>
+
+    <script>
+        // 計算總金額
+        function calculateTotal() {
+            let total = 0;
+
+            // 麵線糊尺寸
+            const sizeInput = document.querySelector('input[name="size"]:checked');
+            if (sizeInput) {
+                total += parseInt(sizeInput.dataset.price);
+            }
+
+            // 加價配料
+            const paidToppings = document.querySelectorAll('input[name="paidTopping"]:checked');
+            paidToppings.forEach(topping => {
+                total += parseInt(topping.dataset.price);
+            });
+
+            // 飲料
+            const drinks = document.querySelectorAll('input[name="drink"]:checked');
+            drinks.forEach(drink => {
+                total += parseInt(drink.dataset.price);
+            });
+
+            document.getElementById('totalAmount').textContent = `NT$ ${total}`;
+        }
+
+        // 監聽所有價格相關的變更
+        document.querySelectorAll('input[name="size"], input[name="paidTopping"], input[name="drink"]').forEach(input => {
+            input.addEventListener('change', calculateTotal);
+        });
+
+        // 表單提交處理
+        document.getElementById('orderForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // 收集表單資料
+            const formData = new FormData(this);
+            const orderData = {
+                pickupTime: formData.get('pickupTime'),
+                size: formData.get('size'),
+                fixedToppings: formData.getAll('fixedTopping'),
+                freeToppings: formData.getAll('freeTopping'),
+                paidToppings: formData.getAll('paidTopping'),
+                drinks: formData.getAll('drink'),
+                customerName: formData.get('customerName'),
+                customerPhone: formData.get('customerPhone'),
+                notes: formData.get('notes'),
+                totalAmount: document.getElementById('totalAmount').textContent
+            };
+
+            // 這裡可以將資料傳送到後端
+            console.log('訂單資料：', orderData);
+
+            // 顯示成功訊息
+            alert(`訂單已送出！\n姓名：${orderData.customerName}\n自取時間：${orderData.pickupTime}\n總金額：${orderData.totalAmount}\n\n我們會盡快為您準備餐點！`);
+
+            // 重置表單
+            this.reset();
+            calculateTotal();
+        });
+    </script>
+</body>
+
+</html>
